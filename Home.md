@@ -1,1 +1,2 @@
 * Using submodule: https://git-scm.com/book/en/v2/Git-Tools-Submodules
+* Moving folders in Colab: https://stackoverflow.com/questions/48298146/changing-directory-in-google-colab-breaking-out-of-the-python-interpreter
